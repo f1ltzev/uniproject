@@ -7,9 +7,9 @@ var PAGE_TEMPLATES = {
       '    <div class="hero__slider" data-hero-slider>' +
       '      <button class="hero__arrow hero__arrow--prev" type="button" data-hero-prev aria-label="Previous slide">‹</button>' +
       '      <div class="hero__slides">' +
-      '        <div class="hero__slide hero__slide--active"><div class="hero__placeholder">Image</div></div>' +
-      '        <div class="hero__slide"><div class="hero__placeholder">Image</div></div>' +
-      '        <div class="hero__slide"><div class="hero__placeholder">Image</div></div>' +
+      '        <div class="hero__slide hero__slide--active"><div class="hero__placeholder hero__placeholder--1">Image</div></div>' +
+      '        <div class="hero__slide"><div class="hero__placeholder hero__placeholder--2"><img src="./media/ddd.png" alt="Cupcake" class="hero__placeholder-image"></div></div>' +
+      '        <div class="hero__slide"><div class="hero__placeholder hero__placeholder--3">Image</div></div>' +
       '      </div>' +
       '      <button class="hero__arrow hero__arrow--next" type="button" data-hero-next aria-label="Next slide">›</button>' +
       '    </div>' +
@@ -22,11 +22,11 @@ var PAGE_TEMPLATES = {
       '      <button class="popular__arrow popular__arrow--prev" type="button" data-popular-prev aria-label="Scroll left">‹</button>' +
       '      <div class="popular__viewport" data-popular-viewport>' +
       '        <div class="popular__track">' +
-      '          <article class="product-card" data-fade-in><div class="product-card__image-wrap"><img src="https://via.placeholder.com/280x200/4A2C2A/FADADD?text=Cupcake" alt="Strawberry Cupcake" class="product-card__image"></div><div class="product-card__body"><h3 class="product-card__title">Strawberry Dream</h3><span class="product-card__price">$4.50</span></div></article>' +
-      '          <article class="product-card" data-fade-in><div class="product-card__image-wrap"><img src="https://via.placeholder.com/280x200/4A2C2A/FADADD?text=Cupcake" alt="Chocolate Cupcake" class="product-card__image"></div><div class="product-card__body"><h3 class="product-card__title">Chocolate Velvet</h3><span class="product-card__price">$4.90</span></div></article>' +
-      '          <article class="product-card" data-fade-in><div class="product-card__image-wrap"><img src="https://via.placeholder.com/280x200/4A2C2A/FADADD?text=Cupcake" alt="Vanilla Cupcake" class="product-card__image"></div><div class="product-card__body"><h3 class="product-card__title">Vanilla Cloud</h3><span class="product-card__price">$4.20</span></div></article>' +
-      '          <article class="product-card" data-fade-in><div class="product-card__image-wrap"><img src="https://via.placeholder.com/280x200/4A2C2A/FADADD?text=Cupcake" alt="Red Velvet Cupcake" class="product-card__image"></div><div class="product-card__body"><h3 class="product-card__title">Red Velvet</h3><span class="product-card__price">$5.10</span></div></article>' +
-      '          <article class="product-card" data-fade-in><div class="product-card__image-wrap"><img src="https://via.placeholder.com/280x200/4A2C2A/FADADD?text=Cupcake" alt="Blueberry Cupcake" class="product-card__image"></div><div class="product-card__body"><h3 class="product-card__title">Blueberry Kiss</h3><span class="product-card__price">$4.80</span></div></article>' +
+      '          <article class="product-card" data-fade-in><div class="product-card__image-wrap"><img src="./media/StrawberryDream.png" alt="Strawberry Cupcake" class="product-card__image"></div><div class="product-card__body"><h3 class="product-card__title">Strawberry Dream</h3><span class="product-card__price">$4.50</span></div></article>' +
+      '          <article class="product-card" data-fade-in><div class="product-card__image-wrap"><img src="./media/choco.png" alt="Chocolate Cupcake" class="product-card__image"></div><div class="product-card__body"><h3 class="product-card__title">Chocolate Velvet</h3><span class="product-card__price">$4.90</span></div></article>' +
+      '          <article class="product-card" data-fade-in><div class="product-card__image-wrap"><img src="./media/VanillaCloud.png" alt="Vanilla Cupcake" class="product-card__image"></div><div class="product-card__body"><h3 class="product-card__title">Vanilla Cloud</h3><span class="product-card__price">$4.20</span></div></article>' +
+      '          <article class="product-card" data-fade-in><div class="product-card__image-wrap"><img src="./media/RedVelvet.png" alt="Red Velvet Cupcake" class="product-card__image"></div><div class="product-card__body"><h3 class="product-card__title">Red Velvet</h3><span class="product-card__price">$5.10</span></div></article>' +
+      '          <article class="product-card" data-fade-in><div class="product-card__image-wrap"><img src="./media/BlueberryKiss.png" alt="Blueberry Cupcake" class="product-card__image"></div><div class="product-card__body"><h3 class="product-card__title">Blueberry Kiss</h3><span class="product-card__price">$4.80</span></div></article>' +
       '        </div>' +
       '      </div>' +
       '      <button class="popular__arrow popular__arrow--next" type="button" data-popular-next aria-label="Scroll right">›</button>' +
@@ -36,24 +36,20 @@ var PAGE_TEMPLATES = {
       '<section class="category" aria-labelledby="category-title" data-fade-in>' +
       '  <div class="container"><h2 class="section__title" id="category-title">Category</h2>' +
       '    <div class="category__grid">' +
-      '      <article class="category-card"><div class="category-card__image-wrap"><img src="https://via.placeholder.com/280x220/4A2C2A/FADADD?text=Cupcake" alt="Cupcake" class="category-card__image"></div></article>' +
-      '      <article class="category-card"><div class="category-card__image-wrap"><img src="https://via.placeholder.com/280x220/4A2C2A/FADADD?text=Cupcake" alt="Cupcake" class="category-card__image"></div></article>' +
-      '      <article class="category-card"><div class="category-card__image-wrap"><img src="https://via.placeholder.com/280x220/4A2C2A/FADADD?text=Cupcake" alt="Cupcake" class="category-card__image"></div></article>' +
-      '      <article class="category-card"><div class="category-card__image-wrap"><img src="https://via.placeholder.com/280x220/4A2C2A/FADADD?text=Cupcake" alt="Cupcake" class="category-card__image"></div></article>' +
+      '      <div class="product-card"><div class="product-card__image-wrap"><img src="./media/StrawberryDream.png" alt="Strawberry Dream" class="product-card__image"></div><div class="product-card__body"><h3 class="product-title">Strawberry Dream</h3><p class="product-price">$4.50</p></div></div>' +
+      '      <div class="product-card"><div class="product-card__image-wrap"><img src="./media/choco.png" alt="Chocolate Velvet" class="product-card__image"></div><div class="product-card__body"><h3 class="product-title">Chocolate Velvet</h3><p class="product-price">$4.90</p></div></div>' +
+      '      <div class="product-card"><div class="product-card__image-wrap"><img src="./media/VanillaCloud.png" alt="Vanilla Cloud" class="product-card__image"></div><div class="product-card__body"><h3 class="product-title">Vanilla Cloud</h3><p class="product-price">$4.20</p></div></div>' +
+      '      <div class="product-card"><div class="product-card__image-wrap"><img src="./media/RedVelvet.png" alt="Red Velvet" class="product-card__image"></div><div class="product-card__body"><h3 class="product-title">Red Velvet</h3><p class="product-price">$5.10</p></div></div>' +
       '    </div>' +
       '  </div>' +
       '</section>' +
       '<section class="category category--secondary" aria-labelledby="category2-title" data-fade-in>' +
       '  <div class="container"><h2 class="section__title" id="category2-title">Category 2</h2>' +
-      '    <div class="category__grid category__grid--large">' +
-      '      <article class="category-card"><div class="category-card__image-wrap"><img src="https://via.placeholder.com/260x200/4A2C2A/FADADD?text=Item" alt="Product" class="category-card__image"></div></article>' +
-      '      <article class="category-card"><div class="category-card__image-wrap"><img src="https://via.placeholder.com/260x200/4A2C2A/FADADD?text=Item" alt="Product" class="category-card__image"></div></article>' +
-      '      <article class="category-card"><div class="category-card__image-wrap"><img src="https://via.placeholder.com/260x200/4A2C2A/FADADD?text=Item" alt="Product" class="category-card__image"></div></article>' +
-      '      <article class="category-card"><div class="category-card__image-wrap"><img src="https://via.placeholder.com/260x200/4A2C2A/FADADD?text=Item" alt="Product" class="category-card__image"></div></article>' +
-      '      <article class="category-card"><div class="category-card__image-wrap"><img src="https://via.placeholder.com/260x200/4A2C2A/FADADD?text=Item" alt="Product" class="category-card__image"></div></article>' +
-      '      <article class="category-card"><div class="category-card__image-wrap"><img src="https://via.placeholder.com/260x200/4A2C2A/FADADD?text=Item" alt="Product" class="category-card__image"></div></article>' +
-      '      <article class="category-card"><div class="category-card__image-wrap"><img src="https://via.placeholder.com/260x200/4A2C2A/FADADD?text=Item" alt="Product" class="category-card__image"></div></article>' +
-      '      <article class="category-card"><div class="category-card__image-wrap"><img src="https://via.placeholder.com/260x200/4A2C2A/FADADD?text=Item" alt="Product" class="category-card__image"></div></article>' +
+      '    <div class="category__grid">' +
+      '      <div class="product-card"><div class="product-card__image-wrap"><img src="./media/BlueberryKiss.png" alt="Blueberry Kiss" class="product-card__image"></div><div class="product-card__body"><h3 class="product-title">Blueberry Kiss</h3><p class="product-price">$4.80</p></div></div>' +
+      '      <div class="product-card"><div class="product-card__image-wrap"><img src="./media/StrawberryDream.png" alt="Strawberry Dream" class="product-card__image"></div><div class="product-card__body"><h3 class="product-title">Strawberry Dream</h3><p class="product-price">$4.50</p></div></div>' +
+      '      <div class="product-card"><div class="product-card__image-wrap"><img src="./media/choco.png" alt="Chocolate Velvet" class="product-card__image"></div><div class="product-card__body"><h3 class="product-title">Chocolate Velvet</h3><p class="product-price">$4.90</p></div></div>' +
+      '      <div class="product-card"><div class="product-card__image-wrap"><img src="./media/VanillaCloud.png" alt="Vanilla Cloud" class="product-card__image"></div><div class="product-card__body"><h3 class="product-title">Vanilla Cloud</h3><p class="product-price">$4.20</p></div></div>' +
       '    </div>' +
       '  </div>' +
       '</section>'
@@ -70,7 +66,7 @@ var PAGE_TEMPLATES = {
       '    <div class="about__cards">' +
       '      <article class="about-card about-card--founder" data-fade-in>' +
       '        <div class="about-card__media">' +
-      '          <img src="https://images.pexels.com/photos/8530065/pexels-photo-8530065.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Smiling blonde woman holding a pink cupcake gift box in a bakery kitchen" class="about-card__image">' +
+      '          <img src="./media/xs.png" alt="Smiling blonde woman holding a pink cupcake gift box in a bakery kitchen" class="about-card__image">' +
       '        </div>' +
       '        <div class="about-card__content">' +
       '          <h2 class="about-card__title">About Michelle</h2>' +
