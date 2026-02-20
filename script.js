@@ -7,9 +7,9 @@ var PAGE_TEMPLATES = {
       '    <div class="hero__slider" data-hero-slider>' +
       '      <button class="hero__arrow hero__arrow--prev" type="button" data-hero-prev aria-label="Previous slide">‹</button>' +
       '      <div class="hero__slides">' +
-      '        <div class="hero__slide hero__slide--active"><div class="hero__placeholder hero__placeholder--1">Image</div></div>' +
-      '        <div class="hero__slide"><div class="hero__placeholder hero__placeholder--2"><img src="./media/ddd.png" alt="Cupcake" class="hero__placeholder-image"></div></div>' +
-      '        <div class="hero__slide"><div class="hero__placeholder hero__placeholder--3">Image</div></div>' +
+      '        <div class="hero__slide hero__slide--active"><div class="hero__placeholder hero__placeholder--1"><img src="./media/wd.png" alt="Cupcake slide 1" class="hero__placeholder-image"></div></div>' +
+      '        <div class="hero__slide"><div class="hero__placeholder hero__placeholder--2"><img src="./media/ddd.png" alt="Cupcake slide 2" class="hero__placeholder-image"></div></div>' +
+      '        <div class="hero__slide"><div class="hero__placeholder hero__placeholder--3"><img src="./media/wdd.png" alt="Cupcake slide 3" class="hero__placeholder-image"></div></div>' +
       '      </div>' +
       '      <button class="hero__arrow hero__arrow--next" type="button" data-hero-next aria-label="Next slide">›</button>' +
       '    </div>' +
@@ -22,11 +22,11 @@ var PAGE_TEMPLATES = {
       '      <button class="popular__arrow popular__arrow--prev" type="button" data-popular-prev aria-label="Scroll left">‹</button>' +
       '      <div class="popular__viewport" data-popular-viewport>' +
       '        <div class="popular__track">' +
-      '          <article class="product-card" data-fade-in><div class="product-card__image-wrap"><img src="./media/StrawberryDream.png" alt="Strawberry Cupcake" class="product-card__image"></div><div class="product-card__body"><h3 class="product-card__title">Strawberry Dream</h3><span class="product-card__price">$4.50</span></div></article>' +
-      '          <article class="product-card" data-fade-in><div class="product-card__image-wrap"><img src="./media/choco.png" alt="Chocolate Cupcake" class="product-card__image"></div><div class="product-card__body"><h3 class="product-card__title">Chocolate Velvet</h3><span class="product-card__price">$4.90</span></div></article>' +
-      '          <article class="product-card" data-fade-in><div class="product-card__image-wrap"><img src="./media/VanillaCloud.png" alt="Vanilla Cupcake" class="product-card__image"></div><div class="product-card__body"><h3 class="product-card__title">Vanilla Cloud</h3><span class="product-card__price">$4.20</span></div></article>' +
-      '          <article class="product-card" data-fade-in><div class="product-card__image-wrap"><img src="./media/RedVelvet.png" alt="Red Velvet Cupcake" class="product-card__image"></div><div class="product-card__body"><h3 class="product-card__title">Red Velvet</h3><span class="product-card__price">$5.10</span></div></article>' +
-      '          <article class="product-card" data-fade-in><div class="product-card__image-wrap"><img src="./media/BlueberryKiss.png" alt="Blueberry Cupcake" class="product-card__image"></div><div class="product-card__body"><h3 class="product-card__title">Blueberry Kiss</h3><span class="product-card__price">$4.80</span></div></article>' +
+      '          <article class="product-card" data-fade-in data-id="strawberry-dream" data-name="Strawberry Dream" data-price="4.50" data-image="./media/StrawberryDream.png"><div class="product-card__image-wrap"><img src="./media/StrawberryDream.png" alt="Strawberry Cupcake" class="product-card__image"></div><div class="product-card__body"><h3 class="product-card__title">Strawberry Dream</h3><div class="product-footer"><span class="product-card__price">$4.50</span><button class="add-to-cart" type="button">Add to Cart</button></div></div></article>' +
+      '          <article class="product-card" data-fade-in data-id="chocolate-velvet" data-name="Chocolate Velvet" data-price="4.90" data-image="./media/choco.png"><div class="product-card__image-wrap"><img src="./media/choco.png" alt="Chocolate Cupcake" class="product-card__image"></div><div class="product-card__body"><h3 class="product-card__title">Chocolate Velvet</h3><div class="product-footer"><span class="product-card__price">$4.90</span><button class="add-to-cart" type="button">Add to Cart</button></div></div></article>' +
+      '          <article class="product-card" data-fade-in data-id="vanilla-cloud" data-name="Vanilla Cloud" data-price="4.20" data-image="./media/VanillaCloud.png"><div class="product-card__image-wrap"><img src="./media/VanillaCloud.png" alt="Vanilla Cupcake" class="product-card__image"></div><div class="product-card__body"><h3 class="product-card__title">Vanilla Cloud</h3><div class="product-footer"><span class="product-card__price">$4.20</span><button class="add-to-cart" type="button">Add to Cart</button></div></div></article>' +
+      '          <article class="product-card" data-fade-in data-id="red-velvet" data-name="Red Velvet" data-price="5.10" data-image="./media/RedVelvet.png"><div class="product-card__image-wrap"><img src="./media/RedVelvet.png" alt="Red Velvet Cupcake" class="product-card__image"></div><div class="product-card__body"><h3 class="product-card__title">Red Velvet</h3><div class="product-footer"><span class="product-card__price">$5.10</span><button class="add-to-cart" type="button">Add to Cart</button></div></div></article>' +
+      '          <article class="product-card" data-fade-in data-id="blueberry-kiss" data-name="Blueberry Kiss" data-price="4.80" data-image="./media/BlueberryKiss.png"><div class="product-card__image-wrap"><img src="./media/BlueberryKiss.png" alt="Blueberry Cupcake" class="product-card__image"></div><div class="product-card__body"><h3 class="product-card__title">Blueberry Kiss</h3><div class="product-footer"><span class="product-card__price">$4.80</span><button class="add-to-cart" type="button">Add to Cart</button></div></div></article>' +
       '        </div>' +
       '      </div>' +
       '      <button class="popular__arrow popular__arrow--next" type="button" data-popular-next aria-label="Scroll right">›</button>' +
@@ -36,20 +36,20 @@ var PAGE_TEMPLATES = {
       '<section class="category" aria-labelledby="category-title" data-fade-in>' +
       '  <div class="container"><h2 class="section__title" id="category-title">Category</h2>' +
       '    <div class="category__grid">' +
-      '      <div class="product-card"><div class="product-card__image-wrap"><img src="./media/StrawberryDream.png" alt="Strawberry Dream" class="product-card__image"></div><div class="product-card__body"><h3 class="product-title">Strawberry Dream</h3><p class="product-price">$4.50</p></div></div>' +
-      '      <div class="product-card"><div class="product-card__image-wrap"><img src="./media/choco.png" alt="Chocolate Velvet" class="product-card__image"></div><div class="product-card__body"><h3 class="product-title">Chocolate Velvet</h3><p class="product-price">$4.90</p></div></div>' +
-      '      <div class="product-card"><div class="product-card__image-wrap"><img src="./media/VanillaCloud.png" alt="Vanilla Cloud" class="product-card__image"></div><div class="product-card__body"><h3 class="product-title">Vanilla Cloud</h3><p class="product-price">$4.20</p></div></div>' +
-      '      <div class="product-card"><div class="product-card__image-wrap"><img src="./media/RedVelvet.png" alt="Red Velvet" class="product-card__image"></div><div class="product-card__body"><h3 class="product-title">Red Velvet</h3><p class="product-price">$5.10</p></div></div>' +
+      '      <div class="product-card" data-id="strawberry-dream" data-name="Strawberry Dream" data-price="4.50" data-image="./media/StrawberryDream.png"><div class="product-card__image-wrap"><img src="./media/StrawberryDream.png" alt="Strawberry Dream" class="product-card__image"></div><div class="product-card__body"><h3 class="product-title">Strawberry Dream</h3><p class="product-price">$4.50</p><button class="add-to-cart" type="button">Add to Cart</button></div></div>' +
+      '      <div class="product-card" data-id="chocolate-velvet" data-name="Chocolate Velvet" data-price="4.90" data-image="./media/choco.png"><div class="product-card__image-wrap"><img src="./media/choco.png" alt="Chocolate Velvet" class="product-card__image"></div><div class="product-card__body"><h3 class="product-title">Chocolate Velvet</h3><p class="product-price">$4.90</p><button class="add-to-cart" type="button">Add to Cart</button></div></div>' +
+      '      <div class="product-card" data-id="vanilla-cloud" data-name="Vanilla Cloud" data-price="4.20" data-image="./media/VanillaCloud.png"><div class="product-card__image-wrap"><img src="./media/VanillaCloud.png" alt="Vanilla Cloud" class="product-card__image"></div><div class="product-card__body"><h3 class="product-title">Vanilla Cloud</h3><p class="product-price">$4.20</p><button class="add-to-cart" type="button">Add to Cart</button></div></div>' +
+      '      <div class="product-card" data-id="red-velvet" data-name="Red Velvet" data-price="5.10" data-image="./media/RedVelvet.png"><div class="product-card__image-wrap"><img src="./media/RedVelvet.png" alt="Red Velvet" class="product-card__image"></div><div class="product-card__body"><h3 class="product-title">Red Velvet</h3><p class="product-price">$5.10</p><button class="add-to-cart" type="button">Add to Cart</button></div></div>' +
       '    </div>' +
       '  </div>' +
       '</section>' +
       '<section class="category category--secondary" aria-labelledby="category2-title" data-fade-in>' +
       '  <div class="container"><h2 class="section__title" id="category2-title">Category 2</h2>' +
       '    <div class="category__grid">' +
-      '      <div class="product-card"><div class="product-card__image-wrap"><img src="./media/BlueberryKiss.png" alt="Blueberry Kiss" class="product-card__image"></div><div class="product-card__body"><h3 class="product-title">Blueberry Kiss</h3><p class="product-price">$4.80</p></div></div>' +
-      '      <div class="product-card"><div class="product-card__image-wrap"><img src="./media/StrawberryDream.png" alt="Strawberry Dream" class="product-card__image"></div><div class="product-card__body"><h3 class="product-title">Strawberry Dream</h3><p class="product-price">$4.50</p></div></div>' +
-      '      <div class="product-card"><div class="product-card__image-wrap"><img src="./media/choco.png" alt="Chocolate Velvet" class="product-card__image"></div><div class="product-card__body"><h3 class="product-title">Chocolate Velvet</h3><p class="product-price">$4.90</p></div></div>' +
-      '      <div class="product-card"><div class="product-card__image-wrap"><img src="./media/VanillaCloud.png" alt="Vanilla Cloud" class="product-card__image"></div><div class="product-card__body"><h3 class="product-title">Vanilla Cloud</h3><p class="product-price">$4.20</p></div></div>' +
+      '      <div class="product-card" data-id="blueberry-kiss" data-name="Blueberry Kiss" data-price="4.80" data-image="./media/BlueberryKiss.png"><div class="product-card__image-wrap"><img src="./media/BlueberryKiss.png" alt="Blueberry Kiss" class="product-card__image"></div><div class="product-card__body"><h3 class="product-title">Blueberry Kiss</h3><p class="product-price">$4.80</p><button class="add-to-cart" type="button">Add to Cart</button></div></div>' +
+      '      <div class="product-card" data-id="strawberry-dream" data-name="Strawberry Dream" data-price="4.50" data-image="./media/StrawberryDream.png"><div class="product-card__image-wrap"><img src="./media/StrawberryDream.png" alt="Strawberry Dream" class="product-card__image"></div><div class="product-card__body"><h3 class="product-title">Strawberry Dream</h3><p class="product-price">$4.50</p><button class="add-to-cart" type="button">Add to Cart</button></div></div>' +
+      '      <div class="product-card" data-id="chocolate-velvet" data-name="Chocolate Velvet" data-price="4.90" data-image="./media/choco.png"><div class="product-card__image-wrap"><img src="./media/choco.png" alt="Chocolate Velvet" class="product-card__image"></div><div class="product-card__body"><h3 class="product-title">Chocolate Velvet</h3><p class="product-price">$4.90</p><button class="add-to-cart" type="button">Add to Cart</button></div></div>' +
+      '      <div class="product-card" data-id="vanilla-cloud" data-name="Vanilla Cloud" data-price="4.20" data-image="./media/VanillaCloud.png"><div class="product-card__image-wrap"><img src="./media/VanillaCloud.png" alt="Vanilla Cloud" class="product-card__image"></div><div class="product-card__body"><h3 class="product-title">Vanilla Cloud</h3><p class="product-price">$4.20</p><button class="add-to-cart" type="button">Add to Cart</button></div></div>' +
       '    </div>' +
       '  </div>' +
       '</section>'
@@ -122,6 +122,162 @@ var PAGE_TEMPLATES = {
   }
 };
 
+/* ===== CART STATE & HELPERS ===== */
+var CART_STORAGE_KEY = 'tc_cart';
+var cart = [];
+
+function loadCart() {
+  try {
+    var saved = localStorage.getItem(CART_STORAGE_KEY);
+    if (!saved) {
+      cart = [];
+      return;
+    }
+    var parsed = JSON.parse(saved);
+    cart = Array.isArray(parsed) ? parsed : [];
+  } catch (e) {
+    cart = [];
+  }
+}
+
+function saveCart() {
+  try {
+    localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(cart));
+  } catch (e) {
+    // ignore quota errors
+  }
+}
+
+function findCartItemIndex(id) {
+  return cart.findIndex(function (item) { return item.id === id; });
+}
+
+function getCartTotals() {
+  return cart.reduce(function (acc, item) {
+    acc.count += item.quantity;
+    acc.total += item.price * item.quantity;
+    return acc;
+  }, { count: 0, total: 0 });
+}
+
+function bumpProductAnimation(card) {
+  if (!card) return;
+  card.classList.remove('product-card--bump');
+  // force reflow to restart animation
+  void card.offsetWidth;
+  card.classList.add('product-card--bump');
+  setTimeout(function () {
+    card.classList.remove('product-card--bump');
+  }, 220);
+}
+
+function getProductFromCard(card) {
+  if (!card) return null;
+  var id = card.getAttribute('data-id');
+  var name = card.getAttribute('data-name');
+  var priceAttr = card.getAttribute('data-price');
+  var image = card.getAttribute('data-image') || (card.querySelector('img') ? card.querySelector('img').getAttribute('src') : '');
+
+  if (!id || !name || !priceAttr) return null;
+
+  var price = parseFloat(priceAttr);
+  if (isNaN(price)) return null;
+
+  return {
+    id: String(id),
+    name: name,
+    price: price,
+    image: image || '',
+    quantity: 1
+  };
+}
+
+function updateCartUI() {
+  var modal = document.querySelector('[data-cart-modal]');
+  if (!modal) return;
+
+  var itemsList = modal.querySelector('[data-cart-items]');
+  var totalEl = modal.querySelector('[data-cart-total]');
+  var countEl = document.querySelector('[data-cart-count]');
+
+  if (!itemsList) return;
+
+  itemsList.innerHTML = '';
+
+  cart.forEach(function (item) {
+    var li = document.createElement('li');
+    li.className = 'cart-modal__item';
+    li.setAttribute('data-cart-item-id', item.id);
+
+    li.innerHTML =
+      '<img src="' + (item.image || '') + '" alt="' + item.name + '" class="cart-modal__item-image">' +
+      '<div class="cart-modal__item-info">' +
+      '  <h3 class="cart-modal__item-name">' + item.name + '</h3>' +
+      '  <div class="cart-modal__item-meta">' +
+      '    <span class="cart-modal__item-price">$' + item.price.toFixed(2) + '</span>' +
+      '    <div class="cart-modal__quantity">' +
+      '      <button class="cart-modal__quantity-btn" type="button" data-cart-decrease>-</button>' +
+      '      <span class="cart-modal__quantity-value">' + item.quantity + '</span>' +
+      '      <button class="cart-modal__quantity-btn" type="button" data-cart-increase>+</button>' +
+      '    </div>' +
+      '  </div>' +
+      '</div>' +
+      '<button class="cart-modal__remove" type="button" data-cart-remove>Remove</button>';
+
+    itemsList.appendChild(li);
+  });
+
+  var totals = getCartTotals();
+
+  if (totalEl) {
+    totalEl.textContent = '$' + totals.total.toFixed(2);
+  }
+
+  if (countEl) {
+    countEl.textContent = totals.count;
+  }
+}
+
+function addToCart(product, cardElement) {
+  if (!product) return;
+
+  var index = findCartItemIndex(product.id);
+  if (index > -1) {
+    cart[index].quantity += product.quantity || 1;
+  } else {
+    cart.push({
+      id: product.id,
+      name: product.name,
+      price: product.price,
+      image: product.image,
+      quantity: product.quantity || 1
+    });
+  }
+
+  saveCart();
+  updateCartUI();
+  if (cardElement) bumpProductAnimation(cardElement);
+}
+
+function removeFromCart(id) {
+  var index = findCartItemIndex(id);
+  if (index === -1) return;
+  cart.splice(index, 1);
+  saveCart();
+  updateCartUI();
+}
+
+function changeCartQuantity(id, delta) {
+  var index = findCartItemIndex(id);
+  if (index === -1) return;
+  cart[index].quantity += delta;
+  if (cart[index].quantity <= 0) {
+    cart.splice(index, 1);
+  }
+  saveCart();
+  updateCartUI();
+}
+
 /* ===== HASH ROUTING & PAGE SWAPPING ===== */
 (function initRouter() {
   var root = document.querySelector('[data-page-root]');
@@ -184,6 +340,7 @@ function initPageFeatures() {
   initHeroSlider();
   initPopularCarousel();
   initScrollFadeIn();
+  initAddToCartButtons();
 }
 
 function initHeroSlider() {
@@ -244,6 +401,95 @@ function initScrollFadeIn() {
 
   elements.forEach(function (el) { observer.observe(el); });
 }
+
+function initAddToCartButtons() {
+  var cards = document.querySelectorAll('.product-card');
+  if (!cards.length) return;
+
+  cards.forEach(function (card) {
+    var button = card.querySelector('.add-to-cart');
+    if (!button) return;
+
+    // Avoid duplicate listeners on re-render
+    button.addEventListener('click', function () {
+      var product = getProductFromCard(card);
+      if (!product) return;
+      addToCart(product, card);
+    });
+  });
+}
+
+/* ===== CART MODAL ===== */
+(function initCartModal() {
+  var cartButton = document.querySelector('.header__cart');
+  var modal = document.querySelector('[data-cart-modal]');
+
+  if (!cartButton || !modal) return;
+
+  var overlay = modal.querySelector('[data-cart-overlay]');
+  var closeBtn = modal.querySelector('[data-cart-close]');
+  var itemsList = modal.querySelector('[data-cart-items]');
+
+  loadCart();
+  updateCartUI();
+
+  function openModal() {
+    modal.classList.add('is-open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeModal() {
+    modal.classList.remove('is-open');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+
+  cartButton.addEventListener('click', function () {
+    if (modal.classList.contains('is-open')) closeModal();
+    else openModal();
+  });
+
+  if (overlay) {
+    overlay.addEventListener('click', closeModal);
+  }
+
+  if (closeBtn) {
+    closeBtn.addEventListener('click', closeModal);
+  }
+
+  if (itemsList) {
+    itemsList.addEventListener('click', function (e) {
+      var itemEl = e.target.closest('.cart-modal__item');
+      if (!itemEl) return;
+      var id = itemEl.getAttribute('data-cart-item-id');
+      if (!id) return;
+
+      if (e.target.closest('[data-cart-remove]')) {
+        removeFromCart(id);
+        return;
+      }
+
+      if (e.target.closest('[data-cart-increase]')) {
+        changeCartQuantity(id, 1);
+        return;
+      }
+
+      if (e.target.closest('[data-cart-decrease]')) {
+        changeCartQuantity(id, -1);
+        return;
+      }
+    });
+  }
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && modal.classList.contains('is-open')) {
+      closeModal();
+    }
+  });
+
+  updateCartUI();
+})();
 
 /* ===== MOBILE MENU TOGGLE ===== */
 (function initMobileMenu() {
